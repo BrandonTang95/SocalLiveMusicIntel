@@ -1,0 +1,55 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+secrets.toml
+
+# DuckDB warehouse — rebuilt from raw on every run, never committed.
+# NOTE: data/raw/ and data/exports/ ARE tracked. See PROJECT_BRIEF.md §5.
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+data/warehouse.duckdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.python-version
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Notebooks
+.ipynb_checkpoints/
+
+# BI scratch files (the committed .pbix / .twbx are tracked deliberately)
+*.pbix.tmp
+~$*.pbix
+*.twbr
+TableauTemp/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
